@@ -1,6 +1,12 @@
+= Tool Tips
+:toc:
+:numbered:
+:setanchors:
+
 This page is intended for sharing less known tips about tools used in this boilerplate. Tools are computer programs that are used to maintain and support https://github.com/chentsulin/electron-react-boilerplate[electron-react-boilerplate], for example, `git`, `yarn`, `npm` etc.
 
-# How to keep commit history clean
+
+== How to keep commit history clean
 
 When you clone this project and down the line keep your copy updated with the upstream, you end up with lot many commits that are made by contributors to this boilerplate. Meanwhile you too keep committing in your copy in order to develop your project. You may feel that your `git log` is polluted with commits made to this boilerplate, when you prefer `git log` to show only those commits that are directly related to your project. 
 
@@ -17,7 +23,7 @@ git fetch --depth 1 git@github.com:chentsulin/electron-react-boilerplate.git # <
 <2> To fetch updated copy of boilerplate
 
 
-###### Further Readings
+.Further Readings:
 
 . https://git-scm.com/docs/git-clone[`git clone` documentation]
 . https://git-scm.com/docs/git-fetch[`git fetch` documentation]
