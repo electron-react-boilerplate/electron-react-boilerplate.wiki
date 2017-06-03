@@ -103,7 +103,7 @@ Or if you prefer `yarn`
 
 [source, bash]
 ----
-yarn install some-dep --ignore-scripts
+yarn add some-dep --ignore-scripts
 ----
 
 .Further Readings:
