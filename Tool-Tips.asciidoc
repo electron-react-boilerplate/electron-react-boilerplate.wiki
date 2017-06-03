@@ -86,3 +86,26 @@ This would turn off flow-typed errors for the module.
 
 . https://github.com/chentsulin/electron-react-boilerplate/issues/1024[Flow rasies "Required module not found" error #1024]
 . https://github.com/chentsulin/electron-react-boilerplate/tree/master/flow-typed[flow-typed directory]
+
+== How to skip building the DLL immediately after an `npm install`
+
+Currently, `build-dll` script is run whenever a module is installed. You may experience delay in running `npm install` if your project size is huge.
+
+One workaround is to ignore `postinstall` script. To do so, you may run,
+
+[source, bash]
+----
+npm install some-dep --ignore-scripts
+----
+
+Or if you prefer `yarn`
+
+
+[source, bash]
+----
+yarn install some-dep --ignore-scripts
+----
+
+.Further Readings:
+
+. https://github.com/chentsulin/electron-react-boilerplate/issues/1034[Any way to use 'yarn add' without immediately rebuilding the DLL? #1034]
