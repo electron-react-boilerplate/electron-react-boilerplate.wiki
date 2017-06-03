@@ -28,3 +28,61 @@ git fetch --depth 1 git@github.com:chentsulin/electron-react-boilerplate.git # <
 . https://git-scm.com/docs/git-clone[`git clone` documentation]
 . https://git-scm.com/docs/git-fetch[`git fetch` documentation]
 . https://github.com/chentsulin/electron-react-boilerplate/issues/782[Question: Best way to clean repository after initializing new project? #782]
+
+== How to add _missing_ +flow-type+ definitions for third party modules
+
+If +flow-type+ definitions for a module are missing, flow will raise "Required module not found" error.
+
+For example, clone this repository. Add +material-ui+ to `./package.json`. 
+
+[source, bash]
+----
+yarn add material-ui
+----
+
+Then add this line to `Counter.js`
+
+[source, js]
+----
+import AppBar from 'material-ui/AppBar';
+----
+
+If flow is enabled, it will produce following error,
+
+[source, js]
+----
+file: 'file:///<Your path>/electron-react-boilerplate/app/components/Counter.js'
+severity: 'Error'
+message: 'material-ui/AppBar (Required module not found)'
+at: '4,20'
+source: 'flow'
+----
+
+To get around this issue, add `./flow-typed/<npm-module-name>_vx.x.x.js` file, like `./flow-typed/material-ui_vx.x.x.js`. Then add following lines to it,
+
+[source, js]
+----
+declare module 'module' {
+  declare module.exports: any;
+}
+----
+
+In our example, it would be
+
+[source, js]
+----
+declare module 'material-ui' {
+  declare module.exports: any;
+}
+
+declare module 'material-ui/AppBar' {
+  declare module.exports: any;
+}
+----
+
+This would turn off flow-typed errors for the module.
+
+.Further Readings:
+
+. https://github.com/chentsulin/electron-react-boilerplate/issues/1024[Flow rasies "Required module not found" error #1024]
+. https://github.com/chentsulin/electron-react-boilerplate/tree/master/flow-typed[flow-typed directory]
