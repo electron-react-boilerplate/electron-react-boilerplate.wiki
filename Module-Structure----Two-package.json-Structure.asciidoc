@@ -98,7 +98,7 @@ Some examples are
 `eslint`, `webpack`, `babel`, and all their related plugins. These packages will
 not be bundled in the DLL.
 . Add all native modules to `./app/package.json`. +
-For example, `node-postgres`, `node-fibers`, `node-mongodb-native`
+For example, `node-postgres`, `node-fibers`, `node-mongodb-native`, `electron-remote`
 
 == Examples
 
@@ -109,7 +109,8 @@ npm install --save material-ui
 npm install --save redux-form
 
 cd  app
-npm install --save node-postgresnpm install --save node-postgres
+npm install --save node-postgres
+npm install --save electron-remote
 ----
 
 == Further Readings
