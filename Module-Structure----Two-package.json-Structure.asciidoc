@@ -109,7 +109,7 @@ npm install --save material-ui
 npm install --save redux-form
 
 cd  app
-npm install --save node-postgres
+npm install --save node-postgresnpm install --save node-postgres
 ----
 
 == Further Readings
