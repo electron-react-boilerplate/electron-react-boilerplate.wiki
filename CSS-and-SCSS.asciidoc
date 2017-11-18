@@ -28,7 +28,7 @@ Similar syntax is used for SCSS too.
 
 Use following example project to learn how to migrate from CSS to SCSS
 
-. https://github.com/amilajack/popcorn-time-desktop[Popcorn Time Desktop
+. https://github.com/amilajack/popcorn-time-desktop[Popcorn Time Desktop]
 . https://github.com/amilajack/erb-bootstrap-example[ERB Bootstrap Example]
 
 === Further Readings
