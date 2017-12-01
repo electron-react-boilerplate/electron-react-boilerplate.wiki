@@ -37,7 +37,7 @@ added to `./app/package.json`:
 
 Put all your native dependencies in `./app/package.json`.
 
-For example, if you need [node-postgres](https://github.com/brianc/node-postgres), you can do
+For example, if you need https://github.com/brianc/node-postgres[node-postgres], you can do
 
 [source, bash]
 ----
