@@ -2,42 +2,29 @@
 :toc:
 :numbered:
 
-== What is a native module
+== What is a native module?
 
-A native module is any module that requires compilation of
-pass:[C++]/C. Sometimes for performance benefits, some modules are written
-partially in pass:[C++]/C and make calls directly to the node runtime (v8).
+A native module is any module that requires C/pass:[C++] compilation. For improved performance, some modules are written partially in C/pass:[C++] and make calls directly to the Node runtime (V8). Dependencies that require compilation on a user's machine upon installation are referred to as "native dependencies".
 
-These
-kinds of modules, however, require to be compiled on the users computer upon
-installation. These dependencies that need to be compile are referred to as
-"native dependencies" because they rely on code that is compiled on the
-machine.
+https://github.com/brianc/node-postgres[`node-postgres`] is a native module.
 
-== What is non-native module
+== What is a non-native module?
 
-Modules like `material-ui` and `redux-form` do not need to be compiled to
-machine code. They are intended to run inside of the browser. They aren't
-written in C/C++.  Hence they are **not** native modules.
+Modules like `material-ui` and `redux-form` are intended to run inside of the browser and do not require compilation to machine code. They are not written in C/pass:[C++], and thus are **not** native modules. It is unlikely for React or other front-end libraries to have C/pass:[C++] bindings.
 
-On the other hand `node-postgres` is a native module.
+== Identifying native dependencies
 
-It is very unlikely that react or front-end code has bindings to C/pass:[C++].
+Here is a method for determining if a package needs to be added to `./app/package.json`:
 
-== How to identify native dependencies
+. Go to the project's GitHub page
+. If it is written in C/pass:[C++], it is a native module
+. If it depends on any code that is written in C/pass:[C++], it is a native module
 
-Here's a decent way of determining if a package needs to be
-added to `./app/package.json`:
+== Where to place native modules
 
-. Go to that project's Github page
-. If it is written in C/pass:[C++] it is native module
-. If it depends on any code that is written in C/pass:[C++] it is a native module
+Place all of your native dependencies in `./app/package.json`.
 
-== Where to put native modules
-
-Put all your native dependencies in `./app/package.json`.
-
-For example, if you need https://github.com/brianc/node-postgres[node-postgres], you can do
+For example, if you need https://github.com/brianc/node-postgres[`node-postgres`]:
 
 [source, bash]
 ----
@@ -48,40 +35,34 @@ npm install --save node-postgres
 
 == How to build native modules
 
-Native modules are build automatically for you. See the the `postinstall`
-script in `./app/package.json`.
+Native modules are built automatically for you. See the `postinstall` script in `./app/package.json`.
 
 == Webpack and native dependencies
 
-Webpack has issues bundling native dependencies. I'm not sure why this is but
-I suspect this issue has to do with how some modules have dynamic require
-statements:
+Webpack has issues with bundling native dependencies. This may have to do with some modules having dynamic require statements:
 
 [source, js]
 ----
-const foo = 'bar' const baz = 'loo'
+const foo = 'bar'
+const baz = 'loo'
 
 require(foo + baz) // webpack many not be able to resolve this.
 ----
-Currently, `./app/node_modules` are bundled in production, which is terrible
-for app size and performance. But that's what it is.
+Currently, `./app/node_modules` are bundled in production, which is suboptimal for app size and performance.
 
-== Does Webpack process `./app/package.json`
+== Does Webpack process `./app/package.json`?
 
-None of the dependencies inside of `./app/package.json` are touched by
-webpack. Webpack has issues with native dependencies. Because of this, none
-of those dependencies are minified or bundled. So your `./app/node_modules`
-are included in your production app.
+None of the dependencies inside of `./app/package.json` are touched by Webpack. Because Webpack has issues with native dependencies, none of them are minified or bundled. Therefore, `./app/node_modules` is included in your production app.
 
-== Why use Webpack at all
+== Why use Webpack at all?
 
-Electron apps face huge hurdles when it comes to matching native performance.
-There's a number of reasons for that. One of those issues is that a main
-electron app does not have __Ahead-of-Time__ (AOT) compilation. No
-optimizations are made to code performance. `require()` is really slow.
-Webpack helps us reduce the amount of calls made to require by bundling all
-our code (when possible) into single file. Atom is slow primarily because it
-makes so many require statements
+Electron apps face massive obstacles when it comes to matching native performance. There are a number of reasons for this: 
+
+* No __Ahead-of-Time__ (AOT) compilation
+* No optimizations to code performance
+* Slow `require()` (Atom is sluggish primarily because it has so many require statements)
+
+Webpack helps us reduce the amount of calls made to `require()` by bundling all of our code (when possible) into a single file.
 
 == Recommendations
 
@@ -91,11 +72,11 @@ makes so many require statements
 These dependencies
 will be bundled in development to make hot module reloading fast in large
 apps.
-. If you get errors that have some error like {ldquo}cannot find module `x`{rdquo},
-try moving the module `x` to the `./app/package.json`.
-. Add all tooling to `devDependencies` of `./package.json`. +
+. If you get errors like {ldquo}cannot find module `x`{rdquo},
+try moving module `x` to `./app/package.json`.
+. Add all tooling to `devDependencies` in `./package.json`. +
 Some examples are
-`eslint`, `webpack`, `babel`, and all their related plugins. These packages will
+`eslint`, `webpack`, `babel`, and their related plugins. These packages will
 not be bundled in the DLL.
 . Add all native modules to `./app/package.json`. +
 For example, `node-postgres`, `node-fibers`, `node-mongodb-native`, `electron-remote`
@@ -113,6 +94,6 @@ npm install --save node-postgres
 npm install --save electron-remote
 ----
 
-== Further Readings
+== Further Reading
 
 . https://github.com/chentsulin/electron-react-boilerplate/issues/1042[What is exactly native dependency? #1042]
