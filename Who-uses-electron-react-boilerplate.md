@@ -6,3 +6,4 @@
 * [Falcon](https://github.com/falcon-client/falcon)
 * [Popcorn Time Desktop](https://github.com/amilajack/popcorn-time-desktop)
 * [DBGlass](https://github.com/web-pal/DBGlass)
+* [Channels](https://github.com/BuckyMaler/channels)
