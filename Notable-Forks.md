@@ -3,4 +3,5 @@
 * [typescript example](https://github.com/amilajack/erb-typescript-example)
 * [bootstrap example](https://github.com/amilajack/erb-bootstrap-example)
 * [express example](https://github.com/amilajack/erb-express-example)
+* [html video example](https://github.com/amilajack/erb-video-example)
 * [serialport example](https://github.com/amilajack/erb-serialport-example)
