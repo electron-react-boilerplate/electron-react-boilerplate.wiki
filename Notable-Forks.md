@@ -6,3 +6,4 @@
 * [html video example](https://github.com/amilajack/erb-video-example)
 * [serialport example](https://github.com/amilajack/erb-serialport-example)
 * [TypeScript example](https://github.com/ManuKle/electron-react-typescript-boilerplate)
+* [Ant Design example](https://github.com/amilajack/erb-ant-design-example)
