@@ -46,7 +46,7 @@ Webpack has issues with bundling native dependencies. This may have to do with s
 const foo = 'bar'
 const baz = 'loo'
 
-require(foo + baz) // webpack many not be able to resolve this.
+require(foo + baz) // webpack may not be able to resolve this.
 ----
 Currently, `./app/node_modules` are bundled in production, which is suboptimal for app size and performance.
 
