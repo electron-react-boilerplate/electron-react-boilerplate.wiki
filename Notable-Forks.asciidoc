@@ -1,0 +1,18 @@
+Mobx::
+. https://github.com/gzgogo/electron-react-mobx-boilerplate
+
+TypeScript::
+. https://github.com/amilajack/erb-typescript-example[erb-typescript-example]
+. https://github.com/ManuKle/electron-react-typescript-boilerplate
+
+CSS::
+. https://github.com/amilajack/erb-ant-design-example[Ant Design example]
+. https://github.com/amilajack/erb-bootstrap-example[Bootstrap example]
+
+Native Modules Example::
+. https://github.com/amilajack/erb-sqlite-example[sqlite example]
+. https://github.com/amilajack/erb-serialport-example[serialport example]
+
+Miscellaneous Example::
+. https://github.com/amilajack/erb-express-example[express example]
+. https://github.com/amilajack/erb-video-example[html video example]
