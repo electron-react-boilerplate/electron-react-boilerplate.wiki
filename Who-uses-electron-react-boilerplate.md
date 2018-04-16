@@ -1,6 +1,7 @@
 ### Companies
 * [Truly Wireless](https://trulywireless.com/)
 * [PopSQL](https://popsql.io/)
+* [Avertus](http://avertus.ca/)
 
 ### Projects
 * [Falcon](https://github.com/falcon-client/falcon)
