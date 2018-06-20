@@ -16,3 +16,4 @@ Native Modules Example::
 Miscellaneous Example::
 . https://github.com/amilajack/erb-express-example[express example]
 . https://github.com/amilajack/erb-video-example[html video example]
+. https://github.com/amilajack/erb-audio-example[importing audio files example]
