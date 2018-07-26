@@ -9,3 +9,4 @@
 * [DBGlass](https://github.com/web-pal/DBGlass)
 * [Channels](https://github.com/BuckyMaler/channels)
 * [ivideo](https://github.com/phobal/ivideo)
+* [GDLauncher](https://github.com/gorilla-devs/GDLauncher)
