@@ -10,3 +10,4 @@
 * [Channels](https://github.com/BuckyMaler/channels)
 * [ivideo](https://github.com/phobal/ivideo)
 * [GDLauncher](https://github.com/gorilla-devs/GDLauncher)
+* [Tezori](https://github.com/Cryptonomic/Tezori)
