@@ -18,4 +18,4 @@ Miscellaneous Example::
 . https://github.com/amilajack/erb-monorepo-example[monorepo example]
 . https://github.com/amilajack/erb-video-example[html video example]
 . https://github.com/amilajack/erb-audio-example[importing audio files example]
-* https://github.com/amilajack/erb-local-fs-read-example[reading local files at runtime in dev and prod env]
+. https://github.com/amilajack/erb-local-fs-read-example[reading local files at runtime in dev and prod env]
