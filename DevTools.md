@@ -18,8 +18,8 @@ You can find the tabs on Chrome DevTools.
 If you want to update extensions version, please set `UPGRADE_EXTENSIONS` env, just run:
 
 ```bash
-$ UPGRADE_EXTENSIONS=1 npm run dev
+$ UPGRADE_EXTENSIONS=1 yarn run dev
 
 # For Windows
-$ set UPGRADE_EXTENSIONS=1 && npm run dev
+$ set UPGRADE_EXTENSIONS=1 && yarn run dev
 ```
