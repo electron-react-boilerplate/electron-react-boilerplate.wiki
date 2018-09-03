@@ -1,4 +1,4 @@
-### How do I skip building the DLL immediately after an npm install?
+### How do I skip building the DLL immediately after install?
 
 Install the dependency with the `--ignore-scripts` flag. Here's an example:
 ```bash
