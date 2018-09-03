@@ -1,5 +1,5 @@
 ### Companies
-* [Truly Wireless](https://trulywireless.com/)
+* [Truly Wireless](https://truly.co)
 * [PopSQL](https://popsql.io/)
 * [Avertus](http://avertus.ca/)
 
