@@ -1,7 +1,7 @@
 **In main.dev.js**
 
 ```js
-import AppUpdater from "./AppUpdater";
+import AppUpdater from './AppUpdater';
 // Put the next line within the window creation function
 new AppUpdater();
 ```
@@ -9,15 +9,14 @@ new AppUpdater();
 **In a new file named `AppUpdater`**
 
 ```js
-
-import { autoUpdater } from "electron-updater"
+import { autoUpdater } from 'electron-updater';
+import log from 'electron-log';
 
 export default class AppUpdater {
   constructor() {
-    const log = require("electron-log")
-    log.transports.file.level = "info"
-    autoUpdater.logger = log
-    autoUpdater.checkForUpdatesAndNotify()
+    log.transports.file.level = 'info';
+    autoUpdater.logger = log;
+    autoUpdater.checkForUpdatesAndNotify();
   }
 }
 ```
