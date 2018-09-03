@@ -89,22 +89,7 @@ This would turn off flow-typed errors for the module.
 
 == How to skip building the DLL immediately after an `npm install`
 
-Currently, `build-dll` script is run whenever a module is installed. You may experience delay in running `npm install` if your project size is huge.
-
-One workaround is to ignore `postinstall` script. To do so, you may run,
-
-[source, bash]
-----
-npm install some-dep --ignore-scripts
-----
-
-Or if you prefer `yarn`
-
-
-[source, bash]
-----
-yarn add some-dep --ignore-scripts
-----
+See link:../FAQ#how-do-i-skip-building-the-dll-immediately-after-an-npm-install[here]
 
 .Further Readings:
 
