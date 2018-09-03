@@ -30,7 +30,7 @@ For example, if you need https://github.com/brianc/node-postgres[`node-postgres`
 ----
 # From root of the project
 cd app
-npm install --save node-postgres
+yarn add node-postgres
 ----
 
 == How to build native modules
@@ -86,12 +86,12 @@ For example, `node-postgres`, `node-fibers`, `node-mongodb-native`, `electron-re
 [source, bash]
 ----
 # From root of the project
-npm install --save material-ui
-npm install --save redux-form
+yarn add material-ui
+yarn add redux-form
 
 cd  app
-npm install --save node-postgres
-npm install --save electron-remote
+yarn add node-postgres
+yarn add electron-remote
 ----
 
 == Further Reading
