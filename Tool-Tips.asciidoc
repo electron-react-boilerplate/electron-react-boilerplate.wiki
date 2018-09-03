@@ -58,7 +58,7 @@ at: '4,20'
 source: 'flow'
 ----
 
-To get around this issue, add `./flow-typed/<npm-module-name>_vx.x.x.js` file, like `./flow-typed/material-ui_vx.x.x.js`. Then add following lines to it,
+To get around this issue, add `./flow-typed/<module-name>_vx.x.x.js` file, like `./flow-typed/material-ui_vx.x.x.js`. Then add following lines to it,
 
 [source, js]
 ----
@@ -87,9 +87,9 @@ This would turn off flow-typed errors for the module.
 . https://github.com/chentsulin/electron-react-boilerplate/issues/1024[Flow rasies "Required module not found" error #1024]
 . https://github.com/chentsulin/electron-react-boilerplate/tree/master/flow-typed[flow-typed directory]
 
-== How to skip building the DLL immediately after an `npm install`
+== How to skip building the DLL immediately after install
 
-See link:./FAQ#how-do-i-skip-building-the-dll-immediately-after-an-npm-install[here]
+See link:./FAQ#how-do-i-skip-building-the-dll-immediately-after-install[here]
 
 .Further Readings:
 
