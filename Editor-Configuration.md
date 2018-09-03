@@ -6,6 +6,7 @@ apm install editorconfig es6-javascript atom-ternjs javascript-snippets linter l
 **VSCode**
 * [Editorconfig](https://github.com/editorconfig/editorconfig-vscode)
 * [ESLint](https://github.com/Microsoft/vscode-eslint)
+* [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
 * [Flow](https://github.com/flowtype/flow-for-vscode)
 * [Babel](https://github.com/dzannotti/vscode-babel)
 * [Jest](https://github.com/orta/vscode-jest)
