@@ -89,7 +89,7 @@ This would turn off flow-typed errors for the module.
 
 == How to skip building the DLL immediately after an `npm install`
 
-See link:../FAQ#how-do-i-skip-building-the-dll-immediately-after-an-npm-install[here]
+See link:./FAQ#how-do-i-skip-building-the-dll-immediately-after-an-npm-install[here]
 
 .Further Readings:
 
