@@ -1,5 +1,5 @@
 Mobx::
-. https://github.com/gzgogo/electron-react-mobx-boilerplate
+. https://github.com/gzgogo/electron-react-mobx-boilerplate[electron-react-mobx-boilerplate]
 
 TypeScript::
 . https://github.com/amilajack/erb-typescript-example[erb-typescript-example]
