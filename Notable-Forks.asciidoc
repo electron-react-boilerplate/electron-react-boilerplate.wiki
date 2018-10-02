@@ -3,7 +3,7 @@ Mobx::
 
 TypeScript::
 . https://github.com/amilajack/erb-typescript-example[erb-typescript-example]
-. https://github.com/ManuKle/electron-react-typescript-boilerplate
+. https://github.com/ManuKle/electron-react-typescript-boilerplate[electron-react-typescript-boilerplate]
 
 CSS::
 . https://github.com/amilajack/erb-ant-design-example[Ant Design example]
