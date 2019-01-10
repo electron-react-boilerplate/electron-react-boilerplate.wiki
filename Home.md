@@ -1,2 +1,1 @@
-Welcome to the electron-react-boilerplate wiki!
-
+**We've moved all our docs to hour new website, [electron-react-boilerplate.js.org](http://electron-react-boilerplate.js.org)**
