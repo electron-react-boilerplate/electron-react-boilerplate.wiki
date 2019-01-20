@@ -1,1 +1,0 @@
-**We've moved all our docs to hour new website, [electron-react-boilerplate.js.org](http://electron-react-boilerplate.js.org)**
