@@ -1,6 +1,6 @@
 ## Official Docs
 
-**We've moved all our official docs to hour new website, [electron-react-boilerplate.js.org](http://electron-react-boilerplate.js.org)**
+**We've moved all our official docs to our new website, [electron-react-boilerplate.js.org](http://electron-react-boilerplate.js.org)**
 
 ## Community Docs
 
